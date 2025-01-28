@@ -142,4 +142,6 @@ Grab the super.img that's available on the tarfile from stock or by using `dd if
 
 ![image](https://github.com/user-attachments/assets/57ba5e20-59ec-4fc0-aeef-3cf19811ff4d)
 
-6. 
+6. What compression types do you want it packaged? (note that most of them are set to ultra compression to try shrinking the file size)
+
+![image](https://github.com/user-attachments/assets/b1499895-95ac-4da5-bb40-d1a7db4ca663)
