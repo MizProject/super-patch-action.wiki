@@ -1,6 +1,9 @@
 > NOTE: 
 >
 > This part may have some broken English language. For additional assistant, reach out to [Telegram](https://t.me/proj_mizumo_discuss)
+> 
+> Also, before using this, try to make a patched recovery with fastboot on your own and try that. If all else fails, use this as a last resort
+
 
 # Getting Started
 
