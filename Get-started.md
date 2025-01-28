@@ -54,6 +54,14 @@ Also, the shorter the expiration, the more secure, but the more annoying that yo
 
 ![image](https://github.com/user-attachments/assets/06107032-5c25-44ef-8443-bc4a2ba4e98d)
 
+> Note:
+>
+> If you call your Project name: Asuper Build with the url: `asuper-build`, then the SFTP Project directory would be like this:
+
+```sh
+/home/pfs/project/asuper-build/
+```
+
 4. Now, go to the repo you cloned, then settings
 
 ![image](https://github.com/user-attachments/assets/27ab86ce-652c-48c9-8e6e-d926e7840eb6)
