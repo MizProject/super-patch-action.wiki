@@ -145,3 +145,11 @@ Grab the super.img that's available on the tarfile from stock or by using `dd if
 6. What compression types do you want it packaged? (note that most of them are set to ultra compression to try shrinking the file size)
 
 ![image](https://github.com/user-attachments/assets/b1499895-95ac-4da5-bb40-d1a7db4ca663)
+
+7. Enter the link from the GSI that you choose, make sure that link is a direct download of the file and not only an HTML page
+
+8. Select what file type of GSI its currently compressed in? like `img.gz`, `tar.xz`
+
+9. The "Is the GSI sparse" is there because could be GSIs that are sparsed and required to be unsparsed. Although if you have errors on either enabling it, that means that the `system.img` is unsparsed already
+
+10. The SFTP landing path, where the files be put after building
