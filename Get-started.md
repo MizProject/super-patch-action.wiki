@@ -22,9 +22,12 @@ I see, then let's get started!
 - An SFTP Provider like [SourceForge](https://sourceforge.net)
 - Good Knowledge on GitHub
 - Github PAT Keys (Personal Access Token)
+
+To acquire PAT keys: check your personal account settings > Developer Options > Tokens, then create one. Make sure that the PAT keys have these permissions `repo`, enabled and grab and save the keys. (Don't share or lose the key).
+
 - Telegram Bot, consult the Telegram BotFather to continue (For notifying you or your groups)
   
-  To acquire PAT keys: check your personal account settings > Developer Options > Tokens, then create one. Make sure that the PAT keys have these permissions `repo`, enabled and grab and save the keys. (Don't share or lose the key).
+  
 
 # Getting started - First Phase
 
