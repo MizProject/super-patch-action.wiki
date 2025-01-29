@@ -107,6 +107,8 @@ Also, the shorter the expiration, the more secure, but the more annoying that yo
 
 ### For Latest Builders: v4/builder-v06.yml or later
 
+`SFTP_REPO_LINK` = A weblink to redirect to mirror
+
 `SFTP_HOSTS` = the hostname of the sftp target
 
 `SFTP_PORT` = the port of the sftp target, usually its 22
