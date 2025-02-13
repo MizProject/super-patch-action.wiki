@@ -29,7 +29,7 @@ Here is the instruction how to do so!
 But if you are using TWRP, go to Wipe, check data, advanced, change filesystem to ext4, after that change to f2fs, then reboot
 
 
-# Odin on Linux
+## Odin on Linux
 
 1. Download the file
 
